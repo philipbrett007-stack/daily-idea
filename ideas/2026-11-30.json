@@ -1,0 +1,47 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T07:55:00+00:00",
+ "ideas": [
+  {
+   "theme": "Thinking tools",
+   "title": "The 'hot hand fallacy' had a flaw",
+   "idea": "For thirty years, the \"hot hand\" in basketball was the textbook example of people seeing patterns that aren't there. In 1985, Thomas Gilovich, Robert Vallone and Amos Tversky studied shot records, including those of the Philadelphia 76ers, and found no evidence that a player is more likely to score after scoring. Fans, players and coaches were fooled by randomness.\n\nThen in 2015 Joshua Miller and Adam Sanjurjo found a subtle flaw in the method. When you look only at what follows a streak in a short sequence, even a fair coin appears to be less likely to repeat itself than it truly is. The way you select the data builds in a bias against streaks.\n\nCorrect for it, and the original data shows a hot hand. The lesson is double-edged: our intuitions can mislead us, but so can the statistical tests we use to correct them.",
+   "deep_dive": "The trap is easy to fall into and hard to see. Take a fair coin and flip it three times. Now, in each run of three, look at every flip that comes straight after a heads, and note the share of those that are also heads. Averaged across the possible runs, that share is not 50%. Miller and Sanjurjo's table for three flips lists the outcomes: HHH scores 1, HHT scores one half, THH scores 1, while HTH, HTT and THT all score 0, and TTH and TTT have no flip after a heads at all. The average works out at 5/12, about 42%.\n\nThe reason is that a heads near the end of a sequence has no flip after it, so the sequences that do have such a flip are weighted toward ones where heads was followed by tails. The bias shrinks as sequences get longer, but it is still substantial for the lengths used in many studies, and it grows with the length of the streak you are looking at.\n\nMiller and Sanjurjo argue that the 1985 study and its replications used this kind of selection, so their comparisons were biased against finding streaks. Once the bias is corrected, the same data points the other way. Miller and Sanjurjo's paper appeared in Econometrica in 2018, and they argue the earlier conclusions are reversed once the bias is removed.\n\nThe limits matter too. This doesn't prove players are routinely \"on fire\". Studies using different data disagree about how large any effect is in real games, and fans probably still overestimate it. What changed is the burden of proof: the old confident verdict of \"pure illusion\" was not safe.",
+   "examples": [
+    {
+     "title": "The 1985 study that said no",
+     "text": "In 1985 Gilovich, Vallone and Tversky analysed basketball shooting, including records from the Philadelphia 76ers, and reported that the belief in streak shooting was not supported by the data. The paper became a standard example of a cognitive illusion, taught in psychology and economics for decades. Its method looked sound: compare how often players score after a run of hits with how often they score otherwise. The flaw only became visible once Miller and Sanjurjo looked at how the comparison itself is built, which shows how a respected result can stand for 30 years on a hidden statistical assumption."
+    },
+    {
+     "title": "NBA tracking data finds a small effect",
+     "text": "A 2014 analysis by Ezekowitz, Stein and colleagues used tracking cameras in NBA arenas and about 83,000 shots from the 2012-13 season. Crucially, it adjusted for the difficulty of each shot, since a hot player tends to take harder ones. According to the Boston Globe, players on a streak were 1.2 to 2.4 percentage points more likely to hit their next shot. Stein described the effect as real but said people overestimate it. A small, real effect that fans imagine to be large is a good description of where the evidence sits."
+    },
+    {
+     "title": "The coin-flip trap you can test",
+     "text": "Miller and Sanjurjo illustrate the problem with a simple researcher who flips a fair coin a few times and records the flip after every heads. Because of how the sample is built, the recorded proportion of heads comes out below 50% even though the coin is fair. You can check the three-flip case by hand in a couple of minutes: list the eight sequences and score each flip that follows a heads. It is a useful reminder that a tidy-looking test can quietly stack the deck before any data is considered."
+    }
+   ],
+   "why": [
+    "Evidence: a statistical bias in the classic 1985 method, published in Econometrica (2018), reverses the original conclusion on the same kind of data.",
+    "Caveat: studies of real games disagree on how big any hot hand is. One large study of NBA data found no effect in ordinary field goals and a small one in free throws, so this is not a licence to believe in streaks."
+   ],
+   "try_this": "Next time you hear a confident debunking of a 'common-sense' belief, ask: how was the comparison group chosen, and could the selection itself produce the result?",
+   "sources": [
+    {
+     "title": "Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers — Miller & Sanjurjo / Econometrica",
+     "url": "https://econometricsociety.org/publications/econometrica/2018/11/01/surprised-hot-hand-fallacy-truth-law-small-numbers"
+    },
+    {
+     "title": "The hot hand might be real after all — Boston Globe",
+     "url": "https://www.bostonglobe.com/ideas/2014/02/09/the-hot-hand-might-real-after-all/N8V34bGLWhPqk0Sx9yoHWI/story.html?s_campaign=sm_tw"
+    },
+    {
+     "title": "Hot Shots: An Analysis of the 'Hot Hand' in NBA Field Goal and Free Throw Shooting — Lantis & Nesson / NBER",
+     "url": "https://www.nber.org/papers/w26510"
+    }
+   ],
+   "id": "1",
+   "featured": true
+  }
+ ]
+}
