@@ -42,6 +42,170 @@
    ],
    "id": "1",
    "featured": true
+  },
+  {
+   "theme": "Science & nature",
+   "title": "Earth's wobbles set the ice ages' pace",
+   "idea": "Why do ice ages come and go? Part of the answer is geometry. Earth's orbit is not fixed. Its shape stretches and relaxes, its axis tilts a little more or less, and its spin slowly wobbles like a top. None of these changes the total sunlight Earth receives by much, but they change where and when that sunlight falls, especially on the northern summers that decide whether winter snow melts.\n\nThese three rhythms are called Milankovitch cycles, after the Serbian scientist who worked them out. Their periods are about 100,000 years for the orbit's shape, about 41,000 years for the tilt, and about 23,000 years for the wobble.\n\nThe striking part is that the idea was largely ignored for around fifty years, then confirmed when scientists read the same rhythms in ocean-floor mud. The planet's biggest climate swings keep time with the solar system's slow clockwork.",
+   "deep_dive": "Milutin Milankovitch proposed that long-term changes in Earth's orbit could pace the ice ages. NASA's Earth Observatory describes three motions. Eccentricity is the shape of the orbit, which cycles over roughly 100,000 years. Obliquity is the angle of Earth's axis to its orbit, which swings over about 41,000 years and today sits at 23.4 degrees, about halfway between its extremes. Precession, the wobble of the axis combined with the turning of the orbit itself, repeats about every 23,000 years.\n\nEach cycle shifts how sunlight is spread across seasons and latitudes. The theory says that when northern summers are cool, the previous winter's snow survives, ice sheets grow and reflect more light, and cooling feeds on itself.\n\nThe decisive test came in 1976, when Hays, Imbrie and Shackleton published \"Variations in the Earth's Orbit: Pacemaker of the Ice Ages\" in Science. Using deep-sea sediment cores, they showed that major climate changes over the past 450,000 years matched the orbital periods.\n\nWhere it stops: the story is not complete. About 800,000 years ago, the rhythm of ice ages lengthened to about 100,000 years, matching the orbit's eccentricity. Yet eccentricity alters the sunlight Earth receives only slightly. NASA says scientists do not yet have a clear answer for this shift. The orbital cycles are the pacemaker, but feedbacks on Earth itself do much of the work.",
+   "examples": [
+    {
+     "title": "Sediment cores read the orbit",
+     "text": "In 1976, John Imbrie, N.J. Shackleton and Hays reported in Science that deep-sea sediment cores recorded climate changes that lined up with Milankovitch's periods over the previous 450,000 years. The cores act as a long diary of past ocean conditions, so the orbital rhythm could be found in the mud itself rather than only in equations. According to NASA, this evidence led the United States National Research Council to embrace the Milankovitch model. It is a clear case of a theory proving itself when someone measured the right thing."
+    },
+    {
+     "title": "Fifty years of being ignored",
+     "text": "NASA's Earth Observatory notes that for about 50 years Milankovitch's theory was largely ignored. It took a new kind of evidence, long records from the seabed, before the scientific community took it up. The delay is a reminder that a correct idea can sit unused until the data to test it exists, and that dismissal is not the same as refutation. For anyone sitting on an idea that cannot yet be tested, the story is oddly reassuring."
+    },
+    {
+     "title": "The mystery of the 100,000-year beat",
+     "text": "Around 800,000 years ago the ice ages shifted to a 100,000-year cycle, matching the eccentricity period. NASA is open that no clear explanation exists yet, because the direct change in sunlight from eccentricity is small. Here the theory is not wrong but unfinished, and researchers are still working out what amplifies a weak signal into huge ice sheets. It shows what a living scientific idea looks like: a strong core with an honest gap."
+    }
+   ],
+   "why": [
+    "Evidence: orbital periods of about 23,000, 41,000 and 100,000 years match climate records from deep-sea cores spanning the past 450,000 years (Hays, Imbrie and Shackleton, 1976).",
+    "Caveat: the shift to 100,000-year ice-age cycles is still not clearly explained, and the orbit is the pacemaker, not the whole mechanism."
+   ],
+   "try_this": "Think of something you're dismissing because you can't yet test it. What evidence would it take to change your mind, and who is collecting it?",
+   "sources": [
+    {
+     "title": "Milankovitch Orbital Cycles and Their Role in Earth's Climate — NASA",
+     "url": "https://science.nasa.gov/earth/climate-change/milankovitch-orbital-cycles-and-their-role-in-earths-climate/"
+    },
+    {
+     "title": "Milutin Milankovitch — NASA Earth Observatory",
+     "url": "https://science.nasa.gov/earth/earth-observatory/milutin-milankovitch"
+    }
+   ],
+   "id": "2",
+   "featured": false
+  },
+  {
+   "theme": "Psychology & behaviour",
+   "title": "Too many choices: a famous result, softened",
+   "idea": "A famous experiment suggests that more choice makes us buy less. In 2000, Sheena Iyengar and Mark Lepper set up a jam tasting stall in a California supermarket. When 24 flavours were on offer, more people stopped to taste, but only about 3% bought a jar. With 6 flavours, nearly 30% did. The story spread: too much choice paralyses us.\n\nThe follow-up is less tidy. In 2010 Benjamin Scheibehenne and colleagues pooled 63 conditions from 50 experiments with 5,036 participants. The average effect of having more options was virtually zero, though individual studies varied widely.\n\nSo the better idea is not \"choice is bad\". It is that choice overload is real in some situations and absent in others. It is likelier when you have no clear preference, and in published studies it looks bigger than in unpublished ones. A vivid result can be true in one setting and misleading as a rule.",
+   "deep_dive": "The jam study was a field experiment at Draeger's Supermarket in Menlo Park, California. A tasting booth showed either 24 or 6 flavours. According to accounts of the study, about 60% of passers-by stopped at the larger display against about 40% at the smaller one, but only around 3% of those who saw 24 flavours bought, compared with nearly 30% of those who saw 6. Different write-ups put the resulting gap anywhere from six to ten times, and the numbers here come from secondary accounts rather than the paper's own tables, so treat them as approximate.\n\nThe pattern fits an appealing theory: more options raise the effort of comparing and the fear of choosing wrongly, so people avoid deciding. But the theory's reach is the question.\n\nScheibehenne, Greifeneder and Todd's meta-analysis in the Journal of Consumer Research found a mean effect close to zero with considerable variance between studies. They identified some conditions that seem to matter: people who already know what they like are not as troubled by extra items. Yet they found no set of conditions sufficient to produce overload. Published studies also reported larger effects than unpublished ones, which is a classic warning sign.\n\nSo use the idea as a hypothesis about particular situations, such as unfamiliar categories where you have no preferences, and not as a law of human nature.",
+   "examples": [
+    {
+     "title": "The jam stall at Draeger's",
+     "text": "In 2000, Iyengar and Lepper ran a tasting booth in a Menlo Park supermarket offering either 24 or 6 jam flavours. The larger display drew more shoppers, about 60% stopping against about 40%, but about 3% of them bought, compared with nearly 30% at the small display, according to accounts from Columbia Business School and Strategy+Business. The result is real data from a real shop, and it made the idea famous. What it cannot show alone is how often the effect appears elsewhere."
+    },
+    {
+     "title": "A meta-analysis finds almost nothing",
+     "text": "Scheibehenne and colleagues gathered 63 conditions from 50 studies, with 5,036 participants in total, and averaged the effect of larger choice sets. The mean was virtually zero. People with existing preferences were less troubled by extra options. Published experiments showed larger effects than unpublished ones, suggesting some selective reporting. It is the same pattern a careful reader should expect from a striking single study: the first dramatic result shrinks when many others are added."
+    },
+    {
+     "title": "A theory loses favour",
+     "text": "The Christian Science Monitor's 2012 coverage of the 'paradox of choice' noted that some later studies in the same tradition failed to find the jam effect. The idea survived in popular books while the evidence became mixed, a common route for appealing findings. For everyday use, the sensible reading is narrower: when you face a long menu in an area where you have no clear taste, expect decisions to feel harder, and when you do know what you like, a bigger range costs you little."
+    }
+   ],
+   "why": [
+    "Evidence: one field experiment (24 versus 6 jams) and a 2010 meta-analysis of 63 conditions from 50 experiments, 5,036 participants, with a mean effect near zero.",
+    "Caveat: the jam figures here come from secondary accounts, and later work is mixed. Overload seems to depend on context, especially whether you already know your preferences."
+   ],
+   "try_this": "Before your next decision with lots of options, ask: do I already know what I like here? If yes, ignore most of the choices. If no, narrow to three and decide.",
+   "sources": [
+    {
+     "title": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload — Scheibehenne, Greifeneder & Todd / Journal of Consumer Research",
+     "url": "https://econpapers.repec.org/RePEc:oup:jconrs:v:37:y:2010:i:3:p:409-425"
+    },
+    {
+     "title": "When Choice is Demotivating — Iyengar & Lepper / JPSP",
+     "url": "https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf"
+    },
+    {
+     "title": "The Paradox of Choice: A theory loses favor — Donald Marron / Christian Science Monitor",
+     "url": "https://csmonitor.com/layout/set/amphtml/Business/Donald-Marron/2012/0719/The-Paradox-of-Choice-A-theory-loses-favor"
+    }
+   ],
+   "id": "3",
+   "featured": false
+  },
+  {
+   "theme": "Philosophy & wisdom",
+   "title": "Mill: make someone the official dissenter",
+   "idea": "John Stuart Mill argued in On Liberty that silencing an opinion is a mistake even if you are sure it is wrong. The opinion may be true, and to refuse to hear it is to assume you cannot be wrong. It may hold part of the truth, since the prevailing view is rarely the whole of it. And the harm falls on everyone, present and future, who is deprived of the argument.\n\nThe modern version of that thought is practical: build disagreement into the structure, because goodwill alone is fragile. Organisations that fear being blindsided have sometimes given someone the formal job of arguing the other side.\n\nIsrael did this after the shock of the 1973 war, when a confident assumption that war was unlikely survived warnings. The idea is not to be contrary for sport. It is to make sure a dissenting case is always heard, by someone whose role protects them for saying it.",
+   "deep_dive": "In Chapter 2 of On Liberty (1859), Mill sets out why free discussion matters. If an opinion is compelled to silence, it may be true, and denying that is to claim infallibility. Even a false opinion may carry a portion of truth, because the prevailing opinion is rarely the whole truth. And in his fuller argument, which these summaries don't quote directly, he adds that a belief never challenged risks becoming a dead dogma, held without understanding. The key point is that the benefit of disagreement is structural: it keeps beliefs honest.\n\nThat raises a practical problem. Dissent in real organisations is socially costly, so it tends to vanish. One response is to make it a role. After the Yom Kippur War of 1973, Israel's Agranat Commission found that military intelligence's research department should not be the state's sole authority on national assessments. The reforms included a department in military intelligence known as Ipcha Mistabra, an Aramaic phrase glossed as \"the contrary is probable\", whose job was to challenge the prevailing assessment. The Catholic Church's older equivalent was the official sceptic in sainthood cases, the so-called devil's advocate, whose role was greatly reduced by the 1983 reform.\n\nWhere it stops: assigned dissent can become routine and ignored. Critics note that a unit built to disagree will be wrong most of the time, and scholars disagree on how well Israel's version has worked. A designated dissenter helps only if leaders actually listen.",
+   "examples": [
+    {
+     "title": "Israel's built-in sceptic",
+     "text": "After the 1973 Yom Kippur War, a public outcry led Israel to set up the Agranat Commission. It concluded that military intelligence's research department could not be the state's only authority on national assessments. One outcome was a review department within military intelligence, known as Ipcha Mistabra, meant to challenge the prevailing view and prevent errors in giving warning. Brookings describes the underlying failure as a 'concept' that war was unlikely, which survived contradictory indicators. Later scholars disagree on how well the unit has worked."
+    },
+    {
+     "title": "The Church's devil's advocate",
+     "text": "For canonisation, the Catholic Church long had an official whose duty was to argue against a candidate, popularly called the devil's advocate. Britannica says the office's role was greatly reduced by John Paul II's 1983 reform. Accounts differ on whether the post was abolished or reshaped, and critics link the change to a surge in saint-making, though those numbers are contested. It illustrates both sides: formal opposition once sat inside a high-stakes decision, and removing it was seen by some as a loss."
+    },
+    {
+     "title": "A team habit you can copy",
+     "text": "The same logic works at small scale. Mill's grounds explain why teams that nominate someone to argue against a plan, or to name what would make it fail, tend to catch errors that politeness would have hidden. It is not a studied case with figures, only an application of Mill's argument. The risk the Israeli case shows is real too: if the assigned sceptic is ignored, or treated as a ritual, the structure protects nobody."
+    }
+   ],
+   "why": [
+    "Evidence: Mill's argument is philosophical, supported here by two institutional cases, Israel's post-1973 reforms and the Church's former office.",
+    "Caveat: designated dissent can be ignored or become routine, and scholars disagree on how well Israel's unit performed. Some secondary sources here are of mixed quality."
+   ],
+   "try_this": "Before your next significant decision, ask someone to argue the strongest case against it for five minutes. Then write down what they changed or didn't.",
+   "sources": [
+    {
+     "title": "The fog of certainty: Learning from the intelligence failures of the 1973 war — Brookings",
+     "url": "https://www.brookings.edu/articles/the-fog-of-certainty-learning-from-the-intelligence-failures-of-the-1973-war"
+    },
+    {
+     "title": "Agranat Committee — Israel Ministry of Defense Archives",
+     "url": "https://archives.mod.gov.il/sites/English/docs/agranat/Pages/default.aspx"
+    },
+    {
+     "title": "Devil's advocate — Encyclopaedia Britannica",
+     "url": "https://www.britannica.com/topic/devils-advocate"
+    },
+    {
+     "title": "John Stuart Mill — Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/ENTRIES/mill/"
+    }
+   ],
+   "id": "4",
+   "featured": false
+  },
+  {
+   "theme": "Creativity, invention & systems thinking",
+   "title": "The foam pit made the flop possible",
+   "idea": "At the 1968 Olympics, Dick Fosbury won high jump gold by going over the bar backwards, head first, arching his back. It looked absurd. Within a decade almost every elite jumper copied it.\n\nThe popular story is one of a lone eccentric genius. The fuller story is about a system. Fosbury developed his style as a teenager after struggling with the scissors and straddle techniques, adjusting jump by jump. But the technique only made sense because landing areas were changing. Foam rubber pads were arriving, and a backwards landing on your neck and shoulders into sand or sawdust would have been dangerous.\n\nBreakthroughs often need two things: a person willing to try something odd, and a change in the surrounding conditions that makes the odd thing survivable. Look for constraints that have quietly disappeared.",
+   "deep_dive": "Fosbury cleared 7 feet 4¼ inches in Mexico City on 20 October 1968, an Olympic record, according to History.com. He had begun to develop the flop at about age 16 because the established methods, the scissors and the straddle, didn't work well for him. He didn't design it on paper. He kept adjusting a jump that happened to clear the bar.\n\nWhy had no one done it before? One reason is the landing. Accounts of the period describe foam rubber pads as a new development breaking through in the high jump world. Britannica describes the modern landing area as at least 5 by 3 metres and filled with cushioning material. Earlier pits, with sand or sawdust, made landing on the back or neck risky, which pushed jumpers towards techniques that let them land on their feet. Soft landing changed what could be tried.\n\nThe second ingredient was social. The flop looked odd and drew scepticism from the high-jump community at first. Its spread was fast once it won: by the 1972 Olympics, 28 of 40 competitors used it.\n\nWhere it stops: the lesson is not \"wait for technology\". Plenty of changes in conditions go unused. And the sources here are journalistic rather than a detailed history of the sport, so treat the exact weight of the foam-pad factor as a plausible, widely told explanation rather than a measured one.",
+   "examples": [
+    {
+     "title": "A teenager keeps adjusting",
+     "text": "Fosbury began working out his backward style at around 16 after finding the scissors and straddle methods awkward, according to accounts from World Athletics and others. Rather than force a technique, he adapted a jump that worked for him and kept improving it. At the 1968 Olympics in Mexico City he won with a clearance of 7 feet 4¼ inches, an Olympic record. The first lesson: breakthroughs often come from fitting the method to the person, through many small experiments."
+    },
+    {
+     "title": "From curiosity to the norm",
+     "text": "Initial reaction in the high-jump community was sceptical, but results ended the debate. By the 1972 Olympics, 28 of the 40 competitors were using the flop, and within about a decade nearly every elite jumper did, according to Olympics.com's account. A technique that looked like a joke became the default in a few years once it was shown to work. Adoption is often faster than the sceptics expect when the evidence is public and measurable, and a bar is a very clear measurement."
+    },
+    {
+     "title": "Soft landings change the rules",
+     "text": "Foam rubber pads were beginning to transform the high jump at the time, and Britannica describes today's landing area as at least 5 by 3 metres of cushioning. Softer landings meant jumpers could go over head first and land on their back with less risk. The system had shifted before the new technique arrived. In your own work, look at what has recently become cheaper, safer or easier. Something once ruled out may now be worth trying."
+    }
+   ],
+   "why": [
+    "Evidence: well-documented facts (1968 gold, 7 ft 4¼ in, 28 of 40 jumpers using the flop in 1972) plus a widely told account linking the technique to new foam landing areas.",
+    "Caveat: the foam-pad explanation comes from journalistic accounts and is not a measured causal estimate. Fosbury's own persistence mattered too."
+   ],
+   "try_this": "Name one constraint in your work that has quietly changed in the last five years, such as cost, speed or risk. What did you rule out back then that you could try now?",
+   "sources": [
+    {
+     "title": "Fosbury flops to an Olympic record — History.com",
+     "url": "https://www.history.com/this-day-in-history/fosbury-flops-to-an-olympic-record"
+    },
+    {
+     "title": "When high jumper Dick Fosbury changed the game forever — Olympics.com",
+     "url": "https://olympics.com/en/news/when-high-jumper-dick-fosbury-changed-the-game-forever"
+    },
+    {
+     "title": "Dick Fosbury and the flop — World Athletics",
+     "url": "https://worldathletics.org/news/feature/dick-fosbury-flop"
+    }
+   ],
+   "id": "5",
+   "featured": false
   }
  ]
 }
