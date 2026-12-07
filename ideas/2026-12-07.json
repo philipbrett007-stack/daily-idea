@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T07:55:00+00:00",
+ "ideas": [
+  {
+   "id": "1",
+   "featured": true,
+   "theme": "Thinking tools",
+   "title": "The winner's curse: winning means you overpaid",
+   "idea": "When several people bid on something whose true value is the same for all of them, the winner is usually the one whose estimate was most over-optimistic. Winning is itself evidence that you were wrong in the direction that hurts.\n\nThink of a jar of coins auctioned in a classroom. Every bidder guesses the contents with some error, some high, some low. The highest guess wins, so the winning bid is drawn from the top of the error distribution, and it tends to exceed the real value. The more bidders there are, the more extreme the winning guess.\n\nThe fix is not to stop bidding but to bid as if your own estimate is flattered by the act of winning: shade your bid down, more so when there are many rivals and the value is very uncertain. Before any competitive purchase, ask what the winning must tell you about everyone who dropped out.",
+   "deep_dive": "The term comes from 1971, when three petroleum engineers, Edward Capen, Robert Clapp and William Campbell, published \"Competitive Bidding in High-Risk Situations\" in the Journal of Petroleum Technology. They argued that companies bidding for offshore oil leases earned lower returns than they had expected. Each firm made a noisy estimate of the oil beneath a tract. Because the oil is the same whoever wins it, the firm with the rosiest estimate pays the most, and gets the tract.\n\nThe economist Richard Thaler brought the idea to a wider audience in his 1988 \"Anomalies\" column in the Journal of Economic Perspectives. He noted that if bidders were fully rational they would adjust for the curse and it would not occur, so seeing it in practice counts as an anomaly. He distinguished a strong version, where the winner loses money, from a milder one, where the winner still profits but less than they expected when they bid.\n\nThe mechanics matter. The curse applies to common-value situations, where the item is worth about the same to everyone but nobody knows exactly what. It does not apply when you are buying something purely for your own taste. It also shrinks if you adjust for it, which is the whole point. And economists are not unanimous that oil firms really fell for it: one alternative reading is that complaints about the curse helped bidders coordinate on lower bids.",
+   "examples": [
+    {
+     "title": "Oil companies and offshore leases",
+     "text": "In 1971 the engineers Capen, Clapp and Campbell, who worked at Atlantic Richfield, argued that returns on early Outer Continental Shelf lease sales in the United States were lower than companies had expected. Their reasoning was that the winning bid in such an auction tends to come from the firm that most overestimated the oil in the ground. Their paper gave the effect its name. Not every economist accepts the story as a pure case of firms making errors, and the AAPG's history of the episode notes that some saw it as a debate about coordination among bidders as well."
+    },
+    {
+     "title": "Thaler's jar of coins",
+     "text": "Richard Thaler describes a simple classroom demonstration: auction a jar of coins to students who each privately estimate its value. The usual result is that the winning bid exceeds what the jar actually holds. Nobody in the room is trying to be foolish. The highest bidder is simply the person whose guess was furthest above the truth, which is the mechanism in miniature. It is an example you can try with friends at almost no cost."
+    },
+    {
+     "title": "Baseball free agents",
+     "text": "Thaler's 1988 column also reports that the economists James Cassing and Richard Douglas found the winner's curse in the market for Major League Baseball free agents. The logic is the same: the team that bids highest is likely the one most optimistic about what the player will deliver. The same logic applies in corporate acquisitions, where Richard Roll's \"hubris hypothesis\" is one proposed account of why buyers overpay."
+    }
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Thaler_Chatham.jpg?width=1000",
+     "caption": "Richard Thaler, whose 1988 column made the winner's curse a standard example in behavioural economics.",
+     "credit": "Chatham House / CC BY 2.0, via Wikimedia Commons",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Richard_Thaler_Chatham.jpg"
+    }
+   ],
+   "why": [
+    "The 1971 oil-bidding paper and Thaler's 1988 review are both well known in economics, and the logic follows from basic statistics.",
+    "Limit: the curse applies to common-value auctions. Some economists doubt that real oil firms systematically fell for it, and well-informed bidders can avoid it."
+   ],
+   "try_this": "Think of a deal you won after a competitive process: a house, a job offer you made, a purchase on an auction site. What did the other bidders know, or guess, that you didn't, and how much did you shade your price to allow for it?",
+   "sources": [
+    {
+     "title": "Anomalies: The Winner's Curse — Richard Thaler / Journal of Economic Perspectives, 1988",
+     "url": "https://stafforini.com/works/thaler-1988-anomalies-winner-curse/"
+    },
+    {
+     "title": "Bid Winners Can Face 'Curse' — AAPG Explorer",
+     "url": "https://explorer.aapg.org/story/articleid/46487/-bid-winners-can-face-curse"
+    },
+    {
+     "title": "Winner's Curse — Encyclopedia.com",
+     "url": "https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/winners-curse"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "theme": "Science & nature",
+   "title": "The biggest migration on Earth happens nightly",
+   "idea": "Every night, across most of the world's oceans, billions of animals rise from the dark depths towards the surface, then sink again at dawn. This diel vertical migration is widely described as the largest animal migration on Earth, measured in numbers and biomass. You will never see it, because it happens hundreds of metres down and in the dark.\n\nThe animals are mostly zooplankton such as copepods, plus small fish. They live between roughly 200 and 1,000 metres by day, in the twilight zone, where few predators can see them. At dusk they climb to feed in food-rich surface waters under cover of darkness, then retreat before sunrise.\n\nIt is not just a curiosity. As the animals return to depth, their waste carries carbon down with them, which helps move carbon from the atmosphere towards the deep ocean.",
+   "deep_dive": "The migration was first noticed by accident. In 1942, sonar operators aboard the USS Jasper, working with scientists Eyring, Christensen and Raitt, saw what looked like a seafloor a few hundred metres down that rose at night and sank by day. It could not be the sea bed. It was named the deep scattering layer, and it was later shown to be dense swarms of living animals, many of them small fish with swim bladders that reflect sound well. WHOI points to a 1948 paper by Martin Johnson that confirmed this.\n\nThe usual explanation is a trade-off. Surface waters are rich in food, but in daylight they are dangerous for animals that visual predators can see. By staying deep by day and feeding at night, the migrators get food with less risk. NOAA describes this as the best explanation for many species.\n\nThe scale is striking but uncertain. One estimate from the Malaspina expedition puts the nightly movement at billions of tonnes of animals, while other sources give different figures, so treat the numbers as rough. Some biomass is hard to pin down: a 2014 study that combined acoustic data with modelling concluded that mesopelagic fish biomass was at least ten times higher than food-web models had suggested. Also, \"largest\" is a common description, not the result of a formal ranking against every other migration.",
+   "examples": [
+    {
+     "title": "The false bottom of 1942",
+     "text": "In 1942, scientists on the USS Jasper, named in accounts as C. F. Eyring, R. J. Christensen and R. W. Raitt, found sonar echoes that looked like a seabed that moved. It rose towards the surface at night and sank at dawn. The echo was first called the ECR layer after their initials. It turned out to be millions of marine animals, especially small fish, reflecting the sonar. The discovery showed that something enormous was going on in water that nobody had been able to watch."
+    },
+    {
+     "title": "A tenfold revision of fish numbers",
+     "text": "In 2014, Xabier Irigoien and colleagues, using acoustic data from the 2010 Malaspina circumnavigation, reported in Nature Communications that mesopelagic fish biomass was far larger than previously thought. Food-web models had suggested roughly 900 to 2,000 million tonnes. Their direct measurements pointed to about ten times that, with a median between 11,000 and 15,000 million tonnes. The authors argued the role of these fish in ocean chemistry needed to be revisited."
+    },
+    {
+     "title": "A carbon pump you can't see",
+     "text": "The Woods Hole Ocean Twilight Zone project links the migration to the biological carbon pump, noting that processes in the twilight zone move as much as 2 to 6 gigatons of carbon from surface to deep ocean each year. NOAA explains one route: animals feed at the surface at night, then excrete at depth, which speeds the transport of carbon towards the ocean floor. A 2019 model estimated that the migration alone shifts about one billion tonnes of carbon a year."
+    }
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Animation_of_diel_migration.gif?width=1000",
+     "caption": "An animation of diel vertical migration: animals rising at night and descending by day.",
+     "credit": "Via Wikimedia Commons (author and licence on the file page)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Animation_of_diel_migration.gif"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mesopelagic_species_impact_on_global_carbon_budget.png?width=1000",
+     "caption": "A diagram of how mesopelagic species affect the global carbon budget.",
+     "credit": "Via Wikimedia Commons (author and licence on the file page)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Mesopelagic_species_impact_on_global_carbon_budget.png"
+    }
+   ],
+   "visual": {
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=r_9MgFueK94",
+    "label": "Blue-water diving in the open ocean (WHOI Ocean Twilight Zone)",
+    "note": "Watch for the animals that appear near the surface at night, the ones that come up from the twilight zone."
+   },
+   "why": [
+    "The phenomenon is documented by NOAA and the Woods Hole Oceanographic Institution, and it began with real sonar records from 1942.",
+    "Limit: the global biomass and carbon figures vary widely between studies, and \"largest migration\" is a common description rather than a measured ranking."
+   ],
+   "try_this": "Tonight, picture the water column beneath a harbour or sea you know. Roughly how much of what lives there is moving between depths in time with the sun, and what does that tell you about how little of the ocean you ever see?",
+   "sources": [
+    {
+     "title": "Vertical migration — NOAA Ocean Explorer",
+     "url": "https://oceanexplorer.noaa.gov/facts/vertical-migration.html"
+    },
+    {
+     "title": "Greatest Migration on Earth Happens under Darkness Every Day — Scientific American",
+     "url": "https://www.scientificamerican.com/article/greatest-migration-on-earth-happens-under-darkness-every-day/"
+    },
+    {
+     "title": "Large mesopelagic fishes biomass and trophic efficiency in the open ocean — Irigoien et al. / Nature Communications",
+     "url": "https://www.doi.org/10.1038/NCOMMS4271"
+    },
+    {
+     "title": "The mysterious false bottom of the twilight zone — Woods Hole Oceanographic Institution",
+     "url": "https://twilightzone.whoi.edu/the-mysterious-false-bottom-of-the-twilight-zone/"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "theme": "Psychology & behaviour",
+   "title": "Choice blindness: explaining choices we never made",
+   "idea": "If you secretly swap what someone chose for what they rejected, they often don't notice, and then they explain why they chose it. This is choice blindness, shown by Petter Johansson, Lars Hall and colleagues at Lund University.\n\nIn the original 2005 study, 120 people were shown 15 pairs of female faces and asked which they found more attractive. On some trials the experimenter used a sleight of hand to hand over the photo the person had just rejected. Most did not spot it, and many offered detailed reasons for a choice they had not made.\n\nThe point is not that we are gullible. It is that the reasons we give for our preferences are often built after the fact. Introspection feels like reading off a record, but sometimes it is closer to storytelling. Treat your own explanations as hypotheses, not as evidence.",
+   "deep_dive": "The 2005 paper, \"Failure to detect mismatches between intention and outcome in a simple decision task\", appeared in Science. The researchers named the effect choice blindness. Accounts differ on the exact detection rate: the British Psychological Society's summary says only about a quarter of the swapped trials were noticed, while other writeups give lower figures for immediate detection, so check the paper before quoting a number.\n\nThe method matters. Participants did not ignore the photo or fail to look at it. They had it in their hands, and the faces were sometimes very different. The researchers then compared the reasons given on swapped trials with those on normal ones, and found people were often just as confident and just as detailed.\n\nThe team moved out of the lab. In 2010 they ran a tasting stall in a supermarket using double-ended jars, so a rejected jam could be offered as the chosen one. In 2013 they altered answers on a political survey. Offering a reward for accuracy did not change detection in the jam study, which makes a motivation explanation less likely.\n\nThe limits are real. Work on political attitudes and voting intention has produced mixed results, and the effect needs a convincing swap. It shows a gap between choice and explanation, not that we never know what we want.",
+   "examples": [
+    {
+     "title": "The faces study, 2005",
+     "text": "In the original Science paper, Johansson, Hall, Sikström and Olsson showed 120 participants 15 pairs of faces and asked them to pick the more attractive. On a minority of trials, they used a card trick to give participants the face they had rejected. Roughly a quarter of the swaps were noticed. On the rest, people accepted the photo and gave reasons for choosing it. The effect gave the phenomenon its name."
+    },
+    {
+     "title": "Jam and tea at a supermarket stall",
+     "text": "In 2010, Hall, Johansson and colleagues set up a tasting stand in a supermarket in Sweden. Shoppers tried two jams or teas and said which they preferred. Using double-ended jars, the team gave them a second taste from the rejected one. Fewer than 20 per cent realised, even when the flavours were very different. A reward for the favourite did not help, and confidence matched that of ordinary trials."
+    },
+    {
+     "title": "Political opinions, 2013",
+     "text": "Hall, Strandberg and colleagues covertly changed participants' answers to a political survey on issues dividing the two main Swedish coalitions, then asked them to explain. Only 22 per cent of manipulated replies were detected, and 92 per cent of participants accepted and endorsed the altered score. Later work reported effects on voting intention too, though the authors of one 2019 paper note that results across studies have been mixed."
+    }
+   ],
+   "visual": {
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=HqekWf-JC-A",
+    "label": "Do you really know why you do what you do? — Petter Johansson (TED)",
+    "note": "Watch the live demonstrations and notice how confidently people explain choices that were secretly switched."
+   },
+   "why": [
+    "Replicated in lab, market-stall and survey settings by the same Lund group, with the original paper in Science.",
+    "Limit: much of the work comes from one research group, detection rates vary by study, and the political effects are less consistent."
+   ],
+   "try_this": "Next time you explain why you prefer something, such as a candidate, a house or a restaurant, write the reason down. A week later, ask whether it would change if the facts did. Which reasons survive?",
+   "sources": [
+    {
+     "title": "When Free Choice Is an Illusion — Scientific American",
+     "url": "https://www.scientificamerican.com/article/when-free-choice-is-an-illusion/"
+    },
+    {
+     "title": "What do I want? Don't ask me: choice blindness at a market stall — BPS Research Digest",
+     "url": "https://bps.org.uk/research-digest/what-do-i-want-dont-ask-me-choice-blindness-market-stall"
+    },
+    {
+     "title": "Magic at the marketplace: Choice blindness for the taste of jam and the smell of tea — Hall et al. / Cognition",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20637455/"
+    },
+    {
+     "title": "Using choice blindness to shift political attitudes — Hall et al. / PLoS ONE",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3622694"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "theme": "Philosophy & wisdom",
+   "title": "Russell's chicken: past safety is not a guarantee",
+   "idea": "In The Problems of Philosophy (1912), Bertrand Russell asks why we trust that the future will resemble the past. His image is a chicken fed every day of its life, who comes to expect the farmer's arrival as good news, until the day the farmer wrings its neck.\n\nThe chicken is not stupid. It is doing what we all do: expecting what has always happened to keep happening. Russell's point is that habit produces expectation but does not supply a reason for it. Each day of feeding feels like more proof, and may be no proof at all if it doesn't tell you what's going on behind the scenes.\n\nThe useful question is not whether the pattern has held, but why it has held. If you know the mechanism, you can say when it would stop. If you only know the record, you are the chicken.",
+   "deep_dive": "Russell used the example in the chapter on induction, the inference from \"it has always happened\" to \"it will happen\". The philosophical puzzle goes back to David Hume: every argument that the future will resemble the past itself assumes that it will. Observation cannot justify induction without already relying on it.\n\nRussell did not conclude that we should stop expecting the sun to rise. He argued that our instinctive expectations are crude, and that a more refined understanding of how nature works would have served the chicken better. Knowing that the farmer feeds the bird in order to eat it would have changed everything.\n\nA caution about the story: many retellings, including the American turkey version, add that the chicken counted the data for a year and was killed at Christmas. Those details are embellishments and are not in Russell's text.\n\nThe lesson is not to distrust all patterns. It is to ask what a long run of success really tells you. A long safe record is strong evidence when it comes from a well-understood process, and weak when the same quiet record would also appear just before a break. The longer the calm, the more important it is to ask what has been hidden from view.",
+   "examples": [
+    {
+     "title": "Russell's own chicken",
+     "text": "In 1912 Russell wrote that a chicken fed daily by a man throughout its life might expect to be fed tomorrow, but that the man who has fed it will finally wring its neck. He used it to show that a belief based only on repeated experience can fail without warning, and that even our trust in sunrise rests on the same kind of expectation. The scene is brief, but it frames the problem of induction in a single image."
+    },
+    {
+     "title": "US house prices before 2006",
+     "text": "The economist Karl Case wrote in 2008 that one national index suggested nominal US home prices never fell between 1975 and 2007, and in a later article that no measure showed a national decline between 1975 and 2006. Prices then fell: by the end of the slump, a 2012 paper by Case, Shiller and Thompson reports, national prices were down almost 32 per cent, and many cities more than 50 per cent. A long unbroken record had been taken for a rule."
+    },
+    {
+     "title": "Long-Term Capital Management, 1998",
+     "text": "The hedge fund Long-Term Capital Management lost around $4.6 billion in less than four months in 1998, after the Russian default of 17 August. Sources differ on how much the default alone explains: some point instead to a flight to liquidity, and one commentator notes that models fail when something happens that the computer did not anticipate. A recapitalisation of $3.65 billion by 14 financial institutions, supervised by the Federal Reserve, followed that September."
+    }
+   ],
+   "why": [
+    "The problem of induction is among the best-known arguments in philosophy, from Hume through Russell.",
+    "Limit: it is a point about justification, not a reason to discard all patterns; the finance examples are illustrations, and each crisis had several causes."
+   ],
+   "try_this": "Pick something you rely on because it has always worked: a supplier, a habit, an assumption about your job. What is the mechanism that has made it work, and what could change that mechanism without you seeing it first?",
+   "sources": [
+    {
+     "title": "The Problems of Philosophy — Bertrand Russell (1912), chapter on induction",
+     "url": "https://sites.pitt.edu/~jdnorton/teaching/2682_confirmation/2024/slides/induction_senses/Russell_Problems_Philosophy.pdf"
+    },
+    {
+     "title": "Housing, Land and the Economic Crisis — Karl Case / Lincoln Institute of Land Policy",
+     "url": "https://www.lincolninst.edu/publications/articles/housing-land-economic-crisis/"
+    },
+    {
+     "title": "Long-Term Capital Management — Wikiwand",
+     "url": "https://www.wikiwand.com/en/Long_Term_Capital_Management"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "theme": "Creativity, invention & systems thinking",
+   "title": "Bridges fail from feedback, not just from force",
+   "idea": "The textbook story says the Tacoma Narrows Bridge fell in 1940 because the wind matched its natural frequency: resonance. Engineers and physicists now say that is the wrong explanation. A 1991 paper in the American Journal of Physics by Billah and Scanlan, among others, points instead to aeroelastic flutter: the deck's own motion changed how the wind pushed on it, feeding energy back in.\n\nThe difference matters for design. Resonance needs a steady outside rhythm. Flutter is self-excited: the structure and the load talk to each other, and the oscillation grows without any matching rhythm from outside.\n\nThe same family of problem struck again in 2000, when the new Millennium Bridge in London swayed sideways under walkers. In both cases, the failure came from a loop between the structure and what acted on it, not from a single force that was too big.",
+   "deep_dive": "On 7 November 1940 the Tacoma Narrows Bridge in Washington state twisted and collapsed in a wind. For decades physics textbooks used the film as a demonstration of resonance. Billah and Scanlan's 1991 paper, \"Resonance, Tacoma Narrows Bridge failure, and undergraduate physics textbooks\", challenged that. Physics Today reports that a 1962 film caption wrongly cited resonant vibration, and the AAPT's guide now states that the collapse was not a case of resonance.\n\nThe account that replaced it is aeroelastic: as the deck twisted, the angle at which wind struck it changed, which absorbed more energy and raised the amplitude. A 1940 report found the bridge too long, its deck too light and its roadway too narrow, and the solid plate girders blocked the wind rather than letting it pass as an open truss would. Sources still differ on the role of vortex shedding, so treat the fine detail as contested.\n\nThe Millennium Bridge in London opened on 10 June 2000 and was closed within days after it swayed sideways under pedestrians. Arup called the effect synchronous lateral excitation. In 2005 Steven Strogatz and colleagues proposed in Nature that as the bridge moved, walkers fell into step, which pushed it harder. That account is itself debated: a 2021 Nature Communications paper argues the feedback can arise without synchronisation.",
+   "examples": [
+    {
+     "title": "Tacoma Narrows, 1940",
+     "text": "On 7 November 1940 the Tacoma Narrows Bridge collapsed in Washington state, a few months after opening. No people died. A 1940 investigation concluded that the bridge was too long, too light and too narrow to resist aerodynamic forces. Later analysis by Robert Scanlan showed the failure mode was torsional flutter, not forced resonance. The footage, filmed by Barney Elliott and Harbine Monroe, is in the US National Film Registry."
+    },
+    {
+     "title": "The textbook that was wrong",
+     "text": "For years, physics textbooks presented the Tacoma collapse as a case of resonance. In 1991 K. Yusuf Billah and Robert Scanlan wrote in the American Journal of Physics that this was misleading. Physics Today reports that their paper fed the AAPT user's guide, which now says the collapse \"was not a case of resonance\". The case shows how a vivid story can outlive the evidence, even in teaching."
+    },
+    {
+     "title": "London's wobbly Millennium Bridge",
+     "text": "The Millennium Bridge opened on 10 June 2000, and was closed after unexpected sideways motion. Arup investigated. In 2005 Strogatz's team in Nature suggested a few walkers falling into step could destabilise it, with critical crowd sizes reported as around 160 to 165 people. The bridge reopened in 2002 after 91 dampers were fitted to absorb both lateral and vertical movement. Later studies dispute whether synchronisation was essential."
+    }
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tacoma_narrows_bridge_collapsed.jpg?width=1000",
+     "caption": "The collapsed Tacoma Narrows Bridge, November 1940.",
+     "credit": "Via Wikimedia Commons (author and licence on the file page)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Tacoma_narrows_bridge_collapsed.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/London_millennium_wobbly_bridge.jpg?width=1000",
+     "caption": "London's Millennium Bridge, the pedestrian bridge that swayed on opening.",
+     "credit": "Via Wikimedia Commons (author and licence on the file page)",
+     "page_url": "https://commons.wikimedia.org/wiki/File:London_millennium_wobbly_bridge.jpg"
+    }
+   ],
+   "why": [
+    "The flutter explanation comes from physics and engineering literature and is stated in the AAPT user's guide; the Millennium Bridge study was published in Nature.",
+    "Limit: the mechanism for the Millennium Bridge is still debated, and sources disagree on small details such as vortex shedding and crowd thresholds."
+   ],
+   "try_this": "Think of a system you work in where output feeds back into input, such as a team, a queue or a budget. Where might a small movement be amplified by the response to it rather than by any outside shock?",
+   "sources": [
+    {
+     "title": "This Month in Physics History: collapse of the Tacoma Narrows Bridge — APS News",
+     "url": "https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge"
+    },
+    {
+     "title": "The Tacoma Narrows Bridge collapse — Physics Today (AIP)",
+     "url": "https://physicstoday.aip.org/quick-study/the-tacoma-narrows-bridge-collapse-1760014552637"
+    },
+    {
+     "title": "Cornell expert in group behavior shows why London's Millennium pedestrian bridge was not built for people — Cornell Chronicle",
+     "url": "https://news.cornell.edu/node/281741"
+    },
+    {
+     "title": "Pedestrian-induced bridge vibration without synchronisation — Nature Communications (2021)",
+     "url": "https://www.nature.com/articles/s41467-021-27568-y"
+    }
+   ]
+  }
+ ]
+}

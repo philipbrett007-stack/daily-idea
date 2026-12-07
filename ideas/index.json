@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-30T07:55:00+00:00",
+ "updated": "2026-12-07T07:55:00+00:00",
  "days": [
+  {
+   "date": "2026-12-07",
+   "count": 5,
+   "titles": [
+    "The winner's curse: winning means you overpaid",
+    "The biggest migration on Earth happens nightly",
+    "Choice blindness: explaining choices we never made",
+    "Russell's chicken: past safety is not a guarantee",
+    "Bridges fail from feedback, not just from force"
+   ]
+  },
   {
    "date": "2026-11-30",
    "count": 5,
