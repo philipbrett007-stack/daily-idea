@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T07:55:00+00:00",
+ "ideas": [
+  {
+   "id": "1",
+   "featured": true,
+   "theme": "Thinking tools",
+   "title": "Experts fall for the gambler's fallacy too",
+   "idea": "The gambler's fallacy is the belief that after a run of one outcome, the opposite is 'due'. Most of us know it from coin tosses and roulette. The unsettling finding is that trained professionals, making consequential decisions, fall for it too. A 2016 study in the Quarterly Journal of Economics by Daniel Chen, Tobias Moskowitz and Kelly Shue found that asylum judges, loan officers and baseball umpires all tended to decide against the grain of their previous call. Approve a case, and the next one is a little more likely to be refused, even when the cases arrive in effectively random order and the merits don't differ. Nobody is flipping a coin on purpose. The mind quietly treats a sequence of decisions as something that ought to look balanced, and so it lets the last decision push on the next one.",
+   "deep_dive": "Chen, Moskowitz and Shue started from a simple logic. If cases reach a decision-maker in effectively random order, then the quality of the current case shouldn't depend on whether the previous one was good or bad. So any link between the previous decision and the current one, once you account for case details, is a sign of bias rather than merit. They looked for exactly that link in three very different settings: refugee asylum courts, loan applications reviewed by officers (including a field experiment in India), and major league baseball, where they studied around 1.5 million called pitches between 2008 and 2012.\n\nIn each setting, decisions leaned in the opposite direction from the one before. According to the National Bureau of Economic Research summary, an asylum judge was 3.3 percentage points more likely to reject an applicant after approving the previous case. In the loan experiment, under a scheme that rewarded approvals regardless of loan quality, officers were eight percentage points less likely to approve a loan after approving the one before. Umpires were 1.5 percentage points less likely to call a strike if the previous pitch was a called strike.\n\nThe effect was stronger for more moderate and less experienced decision-makers, and after longer streaks. It also shrank when the loan officers were paid for accuracy rather than for approvals, which suggests that effort and incentives can dampen it.\n\nThe limits matter. The effect sizes are small per decision, and the authors say they cannot fully rule out a related explanation, sequential contrast effects, where a case simply looks better or worse next to the one before it. The idea is not that experts are foolish. It is that a reasonable-sounding instinct, keeping things balanced, is the wrong instinct when each case should be judged alone.",
+   "examples": [
+    {
+     "title": "Asylum judges and the previous case",
+     "text": "Chen, Moskowitz and Shue analysed refugee asylum court decisions, comparing each judge's call with the one before. They found that a judge who had just approved an applicant was 3.3 percentage points more likely to reject the next one, all else being equal, even though the merits of the cases don't explain the pattern. The gap is modest in any one case, but across thousands of hearings it means some applicants are treated differently purely because of who came before them in the queue."
+    },
+    {
+     "title": "Loan officers paid for approvals",
+     "text": "In a field experiment in India, the researchers had loan officers review loan applications under different incentive schemes. Where officers were rewarded for approvals regardless of loan quality, they were eight percentage points less likely to approve a loan if they had approved the previous one. Where the incentives rewarded accuracy, the bias became much less significant. That is a useful clue for managers: how a decision is rewarded changes how carefully people resist streak-driven instincts."
+    },
+    {
+     "title": "Monte Carlo, August 1913",
+     "text": "The classic story, usually dated to 18 August 1913, has the ball at the Monte Carlo Casino landing on black 26 times in a row. Gamblers kept piling onto red, reasoning that it had to turn, and reportedly lost millions of francs. Wikipedia puts the odds of such a run at around one in 68.4 million. Treat the details as folklore: sources note that the account is widely repeated rather than firmly documented. Its lasting contribution is the other name for the error, the Monte Carlo fallacy."
+    }
+   ],
+   "images": [],
+   "why": [
+    "Three independent settings (asylum courts, loan reviews, 1.5 million baseball pitches) point the same way, in a peer-reviewed economics journal.",
+    "Effects are small per decision, and the authors cannot completely rule out sequential contrast effects as a related explanation.",
+    "The Monte Carlo story is better as a parable than as documented history."
+   ],
+   "try_this": "Next time you make a run of similar judgments (marking, hiring, reviewing, approving), note the outcome of the previous one before each decision and ask: would I judge this one the same way if it came first?",
+   "sources": [
+    {
+     "title": "Decision-Making under the Gambler's Fallacy: Evidence from Asylum Judges, Loan Officers, and Baseball Umpires \u2014 Chen, Moskowitz, Shue / NBER and Quarterly Journal of Economics",
+     "url": "https://www.nber.org/papers/w22026"
+    },
+    {
+     "title": "The Gambler's Fallacy \u2014 NBER Digest",
+     "url": "https://www.nber.org/digest/jun16/gamblers-fallacy"
+    },
+    {
+     "title": "What's Next, Heads or Tails? \u2014 Chicago Booth Review",
+     "url": "https://www.chicagobooth.edu/review/whats-next-heads-or-tails"
+    },
+    {
+     "title": "Gambler's fallacy \u2014 Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gambler%27s_fallacy"
+    }
+   ]
+  }
+ ]
+}
